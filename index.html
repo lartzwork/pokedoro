@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedoro - Cozy Pomodoro Timer</title>
+    <meta name="description" content="Pokémon-themed Pomodoro timer with cozy aesthetics">
+    
+    <!-- Pixel Art Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div id="app" class="app-container">
+        <!-- Background scene -->
+        <img src="assets/backgrounds/bg-1.png" class="background" alt="Cozy Room Background">
+        
+        <!-- Main container -->
+        <main class="main-container">
+            <!-- Pikachu container -->
+            <div class="pikachu-container">
+                <div id="pikachu" class="pikachu pikachu-idle"></div>
+            </div>
+            
+            <!-- Timer display -->
+            <div class="timer-display">
+                <div id="timer" class="timer-text">25:00</div>
+            </div>
+            
+            <!-- GBA battle style menu -->
+            <div class="menu-container">
+                <div class="battle-box">
+                    <!-- Cycle counter -->
+                    <div class="cycle-counter">
+                        <span class="cycle-label">CYCLES</span>
+                        <div class="cycle-controls">
+                            <button class="cycle-arrow cycle-down" data-action="decrease">◀</button>
+                            <span class="cycle-number" id="cycle-count">4</span>
+                            <button class="cycle-arrow cycle-up" data-action="increase">▶</button>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-grid">
+                        <button class="menu-button mode-button selected" data-mode="pomodoro">
+                            <span class="button-label">POMODORO</span>
+                            <span class="button-time">25:00</span>
+                        </button>
+                        <button id="start-button" class="menu-button action-button start-button">
+                            <span class="button-label">START</span>
+                        </button>
+                        <button class="menu-button mode-button selected" data-mode="short-break">
+                            <span class="button-label">SHORT BREAK</span>
+                            <span class="button-time">05:00</span>
+                        </button>
+                        <button class="menu-button mode-button" data-mode="long-break">
+                            <span class="button-label">LONG BREAK</span>
+                            <span class="button-time">15:00</span>
+                        </button>
+                    </div>
+                    
+                    <!-- Control menu (initially hidden) -->
+                    <div class="controls-grid hidden">
+                        <button id="pause-button" class="menu-button control-button">
+                            <span class="button-label">PAUSE</span>
+                        </button>
+                        <button id="reset-button" class="menu-button control-button">
+                            <span class="button-label">RESET</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Controls -->
+            <div class="control-buttons">
+                <button id="mute-toggle" class="mute-button" title="Toggle Sound">
+                    <div class="mute-icon"></div>
+                </button>
+                <button id="fullscreen-toggle" class="fullscreen-button" title="Toggle Fullscreen">
+                    <div class="fullscreen-icon"></div>
+                </button>
+            </div>
+        </main>
+        
+        <!-- Notification overlay -->
+        <div id="notification" class="notification hidden">
+            <div class="notification-content">
+                <span class="notification-text"></span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/howler@2.2.4/dist/howler.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/timer.js"></script>
+    <script src="js/pikachu.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+:root {
+    --color-rose-light: #FFB3BA;
+    --color-blue-baby: #BAE1FF;
+    --color-mint-green: #BAFFC9;
+    --color-beige: #FFFFBA;
+    --color-yellow-soft: #FFE066;
+    --color-cream: #FFF8E7;
+    --color-warm-white: #FFFEF7;
+    --color-lavender: #E6E6FA;
+    --color-red-dark: #FF9999;
+    
+    --color-border-dark: #8B4513;
+    --color-border-light: #D2B48C;
+    --color-text-primary: #2F4F2F;
+    --color-text-secondary: #556B2F;
+    --color-shadow: rgba(0, 0, 0, 0.3);
+    --color-highlight: #FFFF99;
+    
+    --color-selected: #FFD700;
+    --color-hover: var(--color-mint-green);
+    --color-active: var(--color-rose-light);
+    --color-disabled: #CCCCCC;
+    
+    --background-size: min(98vw, 95vh);
+    --pikachu-size: calc(var(--background-size) * 0.20);
+    --menu-width: calc(var(--background-size) * 0.30);
+    --menu-height: calc(var(--background-size) * 0.18);
+    --timer-width: calc(var(--background-size) * 0.65);
+    --timer-height: calc(var(--background-size) * 0.23);
+    --audio-button-size: calc(var(--background-size) * 0.06);
+    --border-radius: calc(var(--background-size) * 0.008);
+    --border-width: calc(var(--background-size) * 0.003);
+    
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    
+    --z-background: 1;
+    --z-pikachu: 10;
+    --z-timer: 20;
+    --z-menu: 30;
+    --z-controls: 40;
+    --z-notification: 100;
+    
+    --duration-fast: 0.2s;
+    --duration-normal: 0.4s;
+    --duration-slow: 0.6s;
+    --duration-idle: 3.0s;
+    
+    --ease-smooth: cubic-bezier(0.4, 0.0, 0.2, 1);
+    --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --ease-elastic: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    
+    --font-primary: 'Pokemon GB', 'Courier New', monospace;
+    --font-pixel: 'Press Start 2P', 'Courier New', 'Monaco', 'Menlo', monospace;
+    --font-size-xs: calc(var(--background-size) * 0.010);
+    --font-size-sm: calc(var(--background-size) * 0.012);
+    --font-size-md: calc(var(--background-size) * 0.014);
+    --font-size-lg: calc(var(--background-size) * 0.016);
+    --font-size-xl: calc(var(--background-size) * 0.020);
+    --font-size-timer: calc(var(--background-size) * 0.10);
+    --font-size-menu-label: calc(var(--background-size) * 0.012);
+    --font-size-menu-time: calc(var(--background-size) * 0.009);
+    --font-size-button: calc(var(--background-size) * 0.013);
+    
+    --shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.1);
+    --shadow-medium: 0 4px 16px rgba(0, 0, 0, 0.15);
+    --shadow-strong: 0 8px 32px rgba(0, 0, 0, 0.2);
+    --shadow-inset: inset 2px 2px 4px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,43 @@
+/* Small Screens */
+@media screen and (max-width: 480px) or (max-height: 480px) {
+    :root {
+        --background-size: min(100vw, 100vh, 400px);
+    }
+}
+
+/* Touch Targets */
+@media (pointer: coarse) {
+    .menu-button,
+    .mute-button {
+        min-width: calc(var(--background-size) * 0.044);
+        min-height: calc(var(--background-size) * 0.044);
+    }
+}
+
+/* Landscape Mobile */
+@media screen and (max-height: 600px) and (orientation: landscape) {
+    .timer-display {
+        top: 12%;
+    }
+    
+    .pikachu-container {
+        top: 60%;
+        left: 25%;
+    }
+    
+    .menu-container {
+        top: 55%;
+        right: 8%;
+    }
+}
+
+/* High DPI */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 2dppx) {
+    .pikachu,
+    .background,
+    .mute-icon,
+    .start-icon {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: pixelated;
+    }
+}
